@@ -1,0 +1,5 @@
+/target
+.db
+obscura
+obscura_worker
+.DS_Store
